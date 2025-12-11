@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Red Realty</title>
+<style>
+body{margin:0;font-family:Arial;background:#f8f8f8}
+header{background:red;color:#fff;padding:20px;font-size:28px;font-weight:bold}
+.nav{display:flex;gap:15px;margin-top:10px}
+.nav a{text-decoration:none;color:white;font-size:14px}
+.hero{background:url('https://picsum.photos/1200/400') center/cover no-repeat;height:300px;display:flex;align-items:center;justify-content:center;color:white;font-size:40px;font-weight:bold;text-shadow:2px 2px 4px black}
+.listing-wrap{padding:20px}
+.house{border:1px solid #ccc;margin-bottom:20px;padding:10px;background:white}
+.house img{width:100%;height:200px;object-fit:cover}
+.btn{background:red;color:white;padding:8px 14px;border:none;cursor:pointer;margin-top:10px}
+footer{background:#222;color:white;padding:20px;margin-top:40px;font-size:14px}
+</style>
+</head>
+<body>
+<header>
+ Red Realty
+ <div class="nav">
+  <a href="#">Home</a>
+  <a href="#">Buy</a>
+  <a href="#">Rent</a>
+  <a href="#">Contact</a>
+ </div>
+</header>
+<div class="hero">FIND YOUR HOME</div>
+<div class="listing-wrap">
+ <div class="house">
+  <img src="https://images.pexels.com/photos/1571460/pexels-photo-1571460.jpeg?auto=compress&cs=tinysrgb&w=800">
+  <h2>2BHK in City</h2>
+  <p>Good house idk description kinda rushed</p>
+  <button class="btn" onclick="alert('Agent will call you lol')">Interested</button>
+ </div>
+ <div class="house">
+  <img src="https://images.pexels.com/photos/271743/pexels-photo-271743.jpeg?auto=compress&cs=tinysrgb&w=800">
+  <h2>Big Villa</h2>
+  <p>Looks fancy kinda expensive</p>
+  <button class="btn" onclick="alert('Okay noted')">Interested</button>
+ </div>
+ <div class="house">
+  <img src="https://images.pexels.com/photos/259962/pexels-photo-259962.jpeg?auto=compress&cs=tinysrgb&w=800">
+  <h2>Budget Room</h2>
+  <p>Small but affordable ig</p>
+  <button class="btn" onclick="alert('cool cool')">Interested</button>
+ </div>
+</div>
+<footer>
+ © 2025 Red Realty | Made fast cuz deadline
+</footer>
+<script>
+let a=0;
+function random(){a++}
+</script>
+</body>
+</html>
